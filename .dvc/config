@@ -1,0 +1,6 @@
+[core]
+    remote = gdrive
+['remote "gdrive"']
+    url = gdrive://1eIeoPF7nDa3e4TE6TZvrijk0W48-GbWJ
+    gdrive_use_service_account = true
+    gdrive_service_account_json_file_path = /home/vishnu/vishnu/fire_smmoke_dataset_training/dvc-service-key.json

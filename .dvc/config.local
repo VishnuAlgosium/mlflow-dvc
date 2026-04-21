@@ -1,0 +1,4 @@
+['remote "gdrive"']
+    gdrive_client_id = 304540503192-tsfd7akj2pjsrgmh9l8vp5u2mbbnh5u6.apps.googleusercontent.com
+    gdrive_client_secret = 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
+    gdrive_service_account_json_file_path = /home/vishnu/.dvc-service-key.json

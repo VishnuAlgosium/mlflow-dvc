@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['fire', 'smoke']
+
+roboflow:
+  workspace: algosiumai
+  project: fire_smoke_2-0
+  version: 2
+  license: CC BY 4.0
+  url: https://app.roboflow.com/algosiumai/fire_smoke_2-0/2
